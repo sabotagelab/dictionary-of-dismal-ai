@@ -4,7 +4,7 @@ Anthropic and OpenAI famously stole tons of copyrighted work, burned books, and 
 
 This technical dictionary is an attempt at excising the worst offenders. It is meant to be _technical_: I want to highlight how each `definition' in the dictionary has affected the engineering and scientific work that supports AI systems, from Alignment to X-AI. And of course, how the engineering and scientific work has determined the new definitions. 
 
-This is a permanent work-in-progress, both a process and an [activity](https://www.jstor.org/stable/27743707).
+This is a permanent work-in-progress, both a process and an [activity](https://www.jstor.org/stable/27743707). As can be easily seen, some of the entries are placeholders for a future me or someone else to write them.
 
 
 # Dictionary
@@ -51,6 +51,8 @@ It's hard to measure drift when the baseline is also drifting. Or defend the use
 
 ## E
 
+### Embodiment
+
 ### Ethics
 Deserving of its own dictionary, `Ethics in/of/and AI' is all things to all people. 
 
@@ -61,6 +63,8 @@ If there exists a process that can explain A to Someone, then A is called explai
 
 ### Feedback
 A common approach to fine-tune an AI's parameters towards replicating (statistically speaking) a desired set of responses. (Desired by whoever is doing the fine-tuning, not  necessarily whoever is using the AI, or is subject to its actions).
+
+### Formal Methods
 
 ## G
 
@@ -77,6 +81,9 @@ Yes, it's actually an ML model of some humans' feedback. We'll keep calling it h
 
 ### Intelligence
 I'm not touching this one.
+
+### Interpretability
+
 
 ## J
 
@@ -101,17 +108,32 @@ Lets start by reading Brian Merchant's [book](https://www.newyorker.com/books/pa
 
 ## M
 
+### Materialism 
+
+### Meta-alignment
+The study of when, how and with whom an AI system should align with.
+
 ## N
 
 ### Neuroscience
-A number of approaches to programming/inculcating ethics and values into an AI model rely on evidence from cognitive neuroscience. This brings up the question: have the relevant studies been reproduced, and what is their scope? (I don't have answers).
+A number of approaches to programming/inculcating ethics and values into an AI model rely on evidence from cognitive neuroscience. This brings up the question: have the relevant studies been reproduced, and what is their scope? (I don't have answers yet; but the given the widely recognized crisis of reproducibility in a number of sciences, it seemed like a reasonable question to ask).
 
 ### Neurosymbolic
 I promise I'll find something to say here. For now, I actually like this too much. 
 
 ## O
 
+### Optimization
+Conversations sometimes conflate two levels of optimization: that done by the training and fine-turning algorithms, and that done by the trained ML system _as part of its operation_. The former is at the core of today's ML systems regardless of their purpose and how they are architected to operate; the latter is optional in the sense that one make build an ML system that does not optimize. For example take a decision tree: to find the thresholds along which the decision branches in the tree, an optimization is run (and this constitutes the training). Once trained, the tree runs by making simple Yes/No decisions, no optimization in sight. On the other hand, take a model that does in-context learning; by design, once this model is trained and its weights fixed, its operation is to perform RL on the online data. 
+
+Perhaps a helpful picture is that of ODEs that are continuum representations of certain optimization algorithms: the parameters of the ODE are learned by training, and solving (`running') the (now learned) ODE is equivalent to running an optimization algorithm.
+
+This conflation between the two optimizations is especially noticeable in discussions of artificial moral reasoning (reasoning about the moral stakes of a situation), where an AI is automatically taken to be a utilitarian system because it was trained on data. Yet an LLM could be asked to describe a Kantian approach to a problem, for example. The view is not without its merits, but those merits don't seem to be the focus of these discussions. 
+
 ## P
+
+### Parameter
+The weights and bias terms of a neural network. A locus of some interpretability work, although the sheer number of parameters of today's AI models makes this an ever more tenuous proposition. On the other hand, single neurons [seem](https://arxiv.org/html/2605.08513v1) to still hold disproportionate power to control the outputs of LLMs.
 
 ## Q
 
@@ -122,6 +144,9 @@ Computes the image of a set S by a function f.
 
 ### Reinforcement Learning from Human Feedbackk (RLHF)
 See [Human feedback](#Human-feedback)
+
+### Reproducibility 
+See [Neuroscience](#neuroscience).
 
 ## S
 
@@ -146,17 +171,28 @@ Playing the law of large numbers.
 ### Trans-humanism
 Shuffling off this mortal coil in the most zombie-esque way possible. Also, an occasion for radical misunderstandings of some religious traditions, courtesy of P-man Thiel.
 
+### Trolley Problem
+Apparently one of the most misunderstood, and most misused, thought experiments in philosophy.
+
 ## U
 
 ### Unlearning
 Making an ML model `forget' a data point or a concept. 
+
+### Utilitarian
+
 
 ## V
 
 ### Value lock-in
 Can stochasticity save us from determinism?
 
+### Virtue
+
 ## W
+
+### War
+The pursuit of economic [viability](https://www.ohchr.org/en/press-releases/2025/07/forever-occupation-genocide-and-profit-special-rapporteurs-report-exposes) by other means.
 
 ## X
 
@@ -168,4 +204,7 @@ See [Explainability](#explainability)
 ## Z
 
 ### Zitron
-I wanted something for the letter Z, and Ed Zitron is the most fun-to-watch dour Cassandra about the economics of AI. Which doesn't mean he's wrong. I suggest an ML architecture with a Zitron module that predicts the worst-case outcome of a proposed ML decision and sends it to the C-suite.
+I wanted something for the letter Z, and Ed [Zitron]((https://youtu.be/3sDzlv-VI2U?si=bpTm8GR1I2AGk2EM) is the most fun-to-watch dour Cassandra about the economics of AI. Which doesn't mean he's wrong. I suggest an ML architecture with a Zitron module that predicts the worst-case outcome of a proposed ML decision and sends it to the C-suite.
+
+# Metadictionary Notes
+(M-W) refers to Meriam-Webster's online dictionary.
