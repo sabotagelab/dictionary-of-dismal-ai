@@ -4,6 +4,8 @@ Anthropic and OpenAI famously stole tons of copyrighted work, burned books, and 
 
 This technical dictionary, created by an engineer and scientist who's allergic to bullshit, especially in language, is an attempt at excising the worst offenders. It is meant to be _technical_: I want to highlight how each `definition' in the dictionary has affected the engineering and scientific work that supports AI systems, from Alignment to X-AI. And of course, how the engineering and scientific work has determined the new definitions, from Norms to Thinking. 
 
+This is a permanent work-in-progress, both a process and an [activity](https://www.jstor.org/stable/27743707).
+
 
 # Dictionary
 
@@ -26,14 +28,20 @@ Courtesy of Peter Thiel.
 ## B
 
 ### Bi-alignment
-When one Jenga tower is not precarious enough, add another one on top. See [Alignment](#alignment)
+When one Jenga tower is not precarious enough, use two. See [Alignment](#alignment)
 
 ## C
 
 ### Chain-of-Thought
 It tells you what the model is 'thinking', except that it is not, and it doesn't. 
 
+### Consciousness
+The materialist ocean we swim in makes it hard to dsintinguish what is, in the final analysis, rigorously argued, from what is rigorously computed.
+
 ## D
+
+### Deontic logic
+The logic of obligations and related concepts. Ironically, does not pre-suppose (what's commonly referred to as) a deontic or Kantian outlook on ethics. E.g., Horty's Dominance Act Utilitarianism is (as the name suggests) a logic of utilitarian decision-making.
 
 ### Drift
 It's hard to measure drift when the baseline is also drifting. Or defend the use of the term.
@@ -48,7 +56,14 @@ If there exists a process that can explain A to Someone, then A is called explai
 
 ## F
 
+### Feedback
+A common approach to fine-tune an AI's parameters towards replicating (statistically speaking) a desired set of responses. (Desired by whoever is doing the fine-tuning, not  necessarily whoever is using the AI, or is subject to its actions).
+
 ## G
+
+### Gaza
+Where the tools of genocide (another G-word) are tested and used, before being re-sold to the rest of the world. See [Ethics](#ethics).
+
 
 ## H
 
@@ -57,11 +72,20 @@ Yes, it's actually an ML model of some humans' feedback. We'll keep calling it h
 
 ## I
 
+### Intelligence
+I'm not touching this one.
+
 ## J
+
+### JEPA
+Joint Embedding Predictive Architecture
 
 ## K
 
 ## L
+
+### Logic
+Of the formal kind
 
 ## M
 
@@ -83,6 +107,13 @@ See [Human feedback](#Human-feedback)
 
 ## S
 
+### Sentience
+1. Bring up Sentience whenever the economics of your company don't look good.
+2. Often used interchangeably with [Consciousness](#consciousness), though distinct from it, X is sentient if it is `capable of sensing or feeling' (M-W). By definition, requires a leap of faith to establish, and leaps of faith are, by definition, not available to the scientific method.
+
+### Surrender
+Of the cognitive variety
+
 ### Super Intelligence
 The most orange term in the dictionary. 
 
@@ -94,6 +125,9 @@ Playing the law of large numbers.
 ## U
 
 ## V
+
+### Value lock-in
+Can stochasticity save us from determinism?
 
 ## W
 
