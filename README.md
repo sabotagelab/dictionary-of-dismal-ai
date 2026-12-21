@@ -100,7 +100,7 @@ Of the natural kind.
 ### Logic
 Of the formal kind.
 
-### Loan sharks
+### Loan shark
 When an AI company predicts death and destruction unless we let them have \<what they want on that day\>.
 
 ### Luddite
@@ -204,7 +204,7 @@ See [Explainability](#explainability)
 ## Z
 
 ### Zitron
-I wanted something for the letter Z, and Ed [Zitron]((https://youtu.be/3sDzlv-VI2U?si=bpTm8GR1I2AGk2EM) is the most fun-to-watch dour Cassandra about the economics of AI. Which doesn't mean he's wrong. I suggest an ML architecture with a Zitron module that predicts the worst-case outcome of a proposed ML decision and sends it to the C-suite.
+I wanted something for the letter Z, and Ed [Zitron](https://youtu.be/3sDzlv-VI2U?si=bpTm8GR1I2AGk2EM) is the most fun-to-watch dour Cassandra about the economics of AI. Which doesn't mean he's wrong. I suggest an ML architecture with a Zitron module that predicts the worst-case outcome of a proposed ML decision and sends it to the C-suite.
 
 # Metadictionary Notes
 (M-W) refers to Meriam-Webster's online dictionary.
