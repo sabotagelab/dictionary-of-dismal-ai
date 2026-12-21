@@ -33,7 +33,7 @@ When one Jenga tower is not precarious enough, use two. See [Alignment](#alignme
 ## C
 
 ### Chain-of-Thought
-It tells you what the model is 'thinking', except that it is not, and it doesn't. 
+It tells you what the model is 'thinking', except that it doesn't. 
 
 ### Consciousness
 The materialist ocean we swim in makes it hard to dsintinguish what is, in the final analysis, rigorously argued, from what is rigorously computed.
@@ -91,6 +91,9 @@ Of the formal kind
 
 ## N
 
+### Neuroscience
+A number of approaches to programming/inculcating ethics and values into an AI model rely on evidence from cognitive neuroscience. This brings up the question: have the relevant studies been reproduced, and what is their scope? (I don't have answers).
+
 ### Neurosymbolic
 I promise I'll find something to say here. For now, I actually like this too much. 
 
@@ -112,7 +115,7 @@ See [Human feedback](#Human-feedback)
 2. Often used interchangeably with [Consciousness](#consciousness), though distinct from it, X is sentient if it is `capable of sensing or feeling' (M-W). By definition, requires a leap of faith to establish, and leaps of faith are, by definition, not available to the scientific method.
 
 ### Surrender
-Of the cognitive variety
+Of the cognitive variety.
 
 ### Super Intelligence
 The most orange term in the dictionary. 
@@ -122,7 +125,13 @@ The most orange term in the dictionary.
 ### Token-maxxing
 Playing the law of large numbers.
 
+### Trans-humanism
+Shuffling off this mortal coil in the most zombie-esque way possible. Also, an occasion for radical misunderstandings of some religious traditions, courtesy of P-man Thiel.
+
 ## U
+
+### Unlearning
+Making an ML model `forget' a data point or a concept. 
 
 ## V
 
@@ -133,9 +142,12 @@ Can stochasticity save us from determinism?
 
 ## X
 
-### X-AI
+### XAI
 See [Explainability](#explainability)
 
 ## Y
 
 ## Z
+
+### Zitron
+I needed something for the letter Z, and Ed Zitron is the most fun-to-watch dour Cassandra about the economics of AI. Which doesn't mean he's wrong. I suggest an ML architecture with a Zitron module that predicts the worst-case outcome of a proposed ML decision and sends it to the C-suite.
