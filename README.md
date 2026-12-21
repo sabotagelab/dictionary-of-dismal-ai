@@ -4,7 +4,7 @@ Anthropic and OpenAI famously stole tons of copyrighted work, burned books, and 
 
 This technical dictionary is an attempt at excising the worst offenders. It is meant to be _technical_: I want to highlight how each `definition' in the dictionary has affected the engineering and scientific work that supports AI systems, from Alignment to X-AI. And of course, how the engineering and scientific work has determined the new definitions. 
 
-This is a permanent work-in-progress, both a process and an [activity](https://www.jstor.org/stable/27743707). As can be easily seen, some of the entries are placeholders for a future me or someone else to write them.
+This is a permanent work-in-progress, both a process and an [activity](https://www.jstor.org/stable/27743707). As can be easily seen, some of the entries are placeholders for a future me or someone else to write them, and the selection of terms is driven by my interest and time limitations.
 
 
 # Dictionary
@@ -20,7 +20,9 @@ Keep entry headings unique. Links use lowercase heading text, with spaces replac
 ## A
 
 ### Alignment
-Perhaps the biggest offender.
+Perhaps the biggest offender term. Alignment is the attempt at making an AI system perform the tasks it is given, while obeying the constraints one _intends_. If this sounds very general, that's because it is, I think by design: the more general and vague a goal, the easier it is to claim to have reached it. But part of the vagueness is also the concomitant of using generalist AIs that are meant to be used in a very wide range of applications. As we move from domain to domain and context to context, even our intended constraints change, let alone how we express them (which is all the AI has access to) and how we might build the AI to satisfy them -- see [Drift](#drift). 
+
+There are surveys on Alignment, listing its targets, references, mechanisms, and success metrics (respectively, these fill the blanks in the sentence `Align ??? with ??? using ??? to achieve ???'). And, indeed, surveys of surveys. (And with AI, it will become easy to generate n<sup>th</sup> order surveys).
 
 ### Anti-Christ
 Courtesy of Peter Thiel.
@@ -112,6 +114,8 @@ Lets start by reading Brian Merchant's [book](https://www.newyorker.com/books/pa
 
 ### Meta-alignment
 The study of when, how and with whom an AI system should align with.
+
+### Moral Reasoning
 
 ## N
 
