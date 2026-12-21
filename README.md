@@ -22,7 +22,11 @@ Keep entry headings unique. Links use lowercase heading text, with spaces replac
 ### Alignment
 Perhaps the biggest offender term. Alignment is the attempt at making an AI system perform the tasks it is given, while obeying the constraints one _intends_. If this sounds very general, that's because it is, I think by design: the more general and vague a goal, the easier it is to claim to have reached it. But part of the vagueness is also the concomitant of using generalist AIs that are meant to be used in a very wide range of applications. As we move from domain to domain and context to context, even our intended constraints change, let alone how we express them (which is all the AI has access to) and how we might build the AI to satisfy them -- see [Drift](#drift). 
 
-There are surveys on Alignment, listing its targets, references, mechanisms, and success metrics (respectively, these fill the blanks in the sentence `Align ??? with ??? using ??? to achieve ???'). And, indeed, surveys of surveys. (And with AI, it will become easy to generate n<sup>th</sup> order surveys).
+There are surveys on Alignment, listing its targets, references, mechanisms, and success metrics (respectively, these fill the blanks in the sentence `Align ??? with ??? using ??? to achieve ???'). And, indeed, surveys of surveys. (And with AI, it will become easy to generate n<sup>th</sup> order surveys). Yet there is a very big difference between saying, for example, `I want the AI system to have my values' (so-called value alignment) and `I want the AI to adopt my goals' (so-called goal alignment). The difference between values and goals (to stick with this example) leads to differences in operationalizing both alignment efforts, and importantly, to differences in how people understand what's been achieved. And it facilitates sleights of language in papers that start with one meaning of alignment, and shift to another much narrower meaning in the experiments, to finally claim success on the original meaning. Yet many conversations, including in technical circles, are content to speak of alignment tour court. So what's the use of a term that's all things to all people?
+
+It would seem this term has been reduced to playing a rhetorical role, its original motivation notwithstanding. It sends the message that 1) controlling AI is difficult, at best we can hope for `aligning' the two arrows (our intentions and the AI's behavior) in the same general direction, 2) most results can count as success, since the criteria of success are so vague, 3) process is more important than results: alignment is a process, it is not a recognizable outcome (since perfect alignment of the two arrows is not to be expected), which I think gives up the game before the first move is played. Perhaps the emphasis on process for its own sake is a predictable outgrowth of the techno-solutionism that apparently drives much of the AI culture.
+
+I propose three moves to redress this regrettable state of affairs: an emphasis on explicit norms (broadly understood initially), on application-level compliance, not only AI-level constraints, and application-specific narrowing of the data that forms the alignment targets (the thing to `align' with). I know, we can't list all conceivable norms, but there isn't a need for that, since a norm is not a recipe for action; I can't think of a serious argument against application-level _compliance_; and the risks of narrowing the fine-tuning data is lesser than the risk of aligning with the average of falsely inclusive data).
 
 ### Anti-Christ
 Courtesy of Peter Thiel.
@@ -30,7 +34,7 @@ Courtesy of Peter Thiel.
 ## B
 
 ### Bi-alignment
-When one Jenga tower is not precarious enough, use two. See [Alignment](#alignment)
+When one Jenga tower is not precarious enough, use two. See [Alignment](#alignment).
 
 ## C
 
@@ -146,6 +150,8 @@ The weights and bias terms of a neural network. A locus of some interpretability
 ### Reachability
 Computes the image of a set S by a function f.
 
+### Refusal 
+
 ### Reinforcement Learning from Human Feedbackk (RLHF)
 See [Human feedback](#Human-feedback)
 
@@ -212,3 +218,5 @@ I wanted something for the letter Z, and Ed [Zitron](https://youtu.be/3sDzlv-VI2
 
 # Metadictionary Notes
 (M-W) refers to Meriam-Webster's online dictionary.
+
+This being a work-in-progress, not all entires are equally fleshed out, nor indeed equally thought about.
