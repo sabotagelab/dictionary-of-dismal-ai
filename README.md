@@ -72,11 +72,13 @@ The materialist ocean we swim in makes it hard to dsintinguish what is, in the f
 
 ## D
 
-### Deontic logic
+### Deontic Logic
 The formal logic of obligations and related concepts. Does not pre-suppose (what's commonly referred to as) a deontic or Kantian outlook on ethics. E.g., Horty's Dominance Act Utilitarianism is a logic of utilitarian decision-making.
 Deontic logic asks questions like: "If I have an obligation to do X, and doing X requires doing Y first, does this imply that I have an obligation to do Y? If yes, does this unattached obligation to Y persist if I no longer have an obligation to X? Is it possible to have contradictory obligations, or is this commonplace an illusion of the way we speak? Am I permitted to do anything I am not expressly forbidden from doing, or are there two kinds of permissions?"
 
 Deontic logic is a key tool in the study of norms. When ethical considerations are viewed through the lens of norms, especially as placing obligations on us and limiting what is (morally) permitted, then deontic logic becomes a tool for analyzing questions of ethics. The scientific and technological question is then: can these analyzes be re-purposed to become design tools of normatively compliant AI, or normatively compliant autonomous systems more generally? Note that I say "compliant" and not "aligned". My bias is that deontic logic, as a tool, promotes studying and enforcing compliance, not mere alignment. Kate Crawford quotes someone in her Atlas of AI as saying that with modern NLP, speech as such no longer mattered. With [alignment](#alignment), ethics as such no longer matter. Deontic logic is a tool to make them matter. Fight me.
+
+See also [Logic](#logic), [Ethics](#ethics) and [Formal Methods](#formal-methods).
 
 ### Drift
 It's hard to measure drift when the baseline is also drifting. Or defend the use of the term.
@@ -104,7 +106,7 @@ A common approach to fine-tune an AI's parameters towards replicating (statistic
 Where the AI tools of genocide (another G-word) are tested and used, before being sold to the rest of the world. See [Ethics](#ethics).
 
 
-## H
+## H [Back to Top](#dictionary)
 
 ### Human
 "The human" is a very handy construct for neglecting important relevant differences between humans (and I'm not talking eye color), defined by juxtaposition to AI, especially in [Alignment](alignment) research. 
