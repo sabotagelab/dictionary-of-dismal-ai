@@ -80,15 +80,13 @@ Deontic logic is a key tool in the study of norms. When ethical considerations a
 
 See also [Logic](#logic), [Ethics](#ethics) and [Formal Methods](#formal-methods).
 
-### Drift
-It's hard to measure drift when the baseline is also drifting. Or defend the use of the term.
 
 ## E
 
 ### Embodiment
 
 ### Ethics
-Deserving of its own dictionary, `Ethics in/of/and AI' is all things to all people. 
+Deserving of its own dictionary, `Ethics in/of/and AI' has been (mis/ab/re-)used enough times to spawn off the term Ethics-washing.
 
 ### Explainability
 If there exists a process that can explain A to Someone, then A is called explainable. OK. But what is explainability in general, apart from the artifact A and the Someone receiving and accepting the explanation?
@@ -109,7 +107,7 @@ Where the AI tools of genocide (another G-word) are tested and used, before bein
 ## H 
 
 ### Human
-"The human" is a very handy construct for neglecting important relevant differences between humans (and I'm not talking eye color), defined by juxtaposition to AI, especially in [Alignment](alignment) research. 
+"The human" is a handy construct that neglects important relevant differences between humans (and I'm not talking eye color), defined by juxtaposition to AI, especially in [Alignment](alignment) research. 
 
 ### Human feedback
 Yes, it's actually an ML model of some humans' feedback. We'll keep calling it human feedback. Ssshhhhh.
@@ -157,7 +155,7 @@ The study of when, how and with whom an AI system should align with.
 ## N
 
 ### Neuroscience
-A number of approaches to programming/inculcating ethics and values into an AI model rely on evidence from cognitive neuroscience. This brings up the question: have the relevant studies been reproduced, and what is their scope? (I don't have answers yet; but the given the widely recognized crisis of reproducibility in a number of sciences, it seemed like a reasonable question to ask).
+A number of approaches to programming/inculcating ethics and values into an AI model rely on evidence from cognitive neuroscience. This brings up the question: have the relevant studies been reproduced, and what is their scope? (I don't have answers yet; but given the widely recognized crisis of reproducibility in a number of sciences, it seemed like a reasonable question to ask).
 
 ### Neurosymbolic
 I promise I'll find something to say here. For now, I actually like this too much. 
@@ -174,14 +172,16 @@ This conflation between the two optimizations is especially noticeable in discus
 ## P
 
 ### Parameter
-The weights and bias terms of a neural network. A locus of some interpretability work, although the sheer number of parameters of today's AI models makes this an ever more tenuous proposition. On the other hand, single neurons [seem](https://arxiv.org/html/2605.08513v1) to still hold disproportionate power to control the outputs of LLMs.
+The weights of a neural network, which get their values in the course of training on data. A locus of some interpretability work, although the sheer number of parameters of today's AI models makes this an ever more tenuous proposition. On the other hand, single neurons [seem](https://arxiv.org/html/2605.08513v1) to still hold disproportionate power to control the outputs of LLMs.
+
+[Back to Top](#dictionary)
 
 ## Q
 
 ## R
 
 ### Reachability
-Computes the image of a set S by a function f.
+Computes the image of a set S by a function f. 
 
 ### Refusal 
 
