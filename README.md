@@ -106,13 +106,15 @@ A common approach to fine-tune an AI's parameters towards replicating (statistic
 Where the AI tools of genocide (another G-word) are tested and used, before being sold to the rest of the world. See [Ethics](#ethics).
 
 
-## H [Back to Top](#dictionary)
+## H 
 
 ### Human
 "The human" is a very handy construct for neglecting important relevant differences between humans (and I'm not talking eye color), defined by juxtaposition to AI, especially in [Alignment](alignment) research. 
 
 ### Human feedback
 Yes, it's actually an ML model of some humans' feedback. We'll keep calling it human feedback. Ssshhhhh.
+
+[Back to Top](#dictionary)
 
 ## I
 
