@@ -1,10 +1,10 @@
-A dictionary of common concepts and terms in AI -- and their effects on the technical work they describe, and the culture and worldview they promote. Written in fits and starts, with each entry meant to be 1-2 paragraphs max, and keeping links to a minimum.
+A dictionary of common concepts and terms in AI -- and their effects on the technical work they describe, and the culture and worldview they promote. Written in fits and starts, with each entry meant to be 3 paragraphs max, and keeping links to a minimum.
 
-Anthropic and OpenAI famously stole tons of copyrighted work, burned books, and pretty much pillaged their way towards building their AI systems. There's another pillaging in progress: that of concepts and terms that ground our understanding of our society, values, and relations to each other. By adopting a smallest common calculable denominator to  values and concepts, and re-defining the terms used to denote them, (the culture of) AI is shaping our worldview -- and therefore our world -- into something dismal. 
+Anthropic, Amazon and OpenAI famously stole tons of copyrighted work, shredded books (including [rare](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/) books), and pretty much pillaged their way towards building their AI systems. There's another pillaging in progress: that of concepts and terms that ground our understanding of our society, values, and relations to each other. By adopting a smallest common calculable denominator to  values and concepts, and re-defining the terms used to denote them, (the culture of) AI is shaping our worldview -- and therefore our world -- into something dismal. 
 
-This technical dictionary is an attempt at excising the worst offenders. It is meant to be _technical_: I want to highlight how each `definition' in the dictionary has affected the engineering and scientific work that supports AI systems, from Alignment to X-AI. And of course, how the engineering and scientific work has determined the new definitions. 
+This technical dictionary is an attempt at excising the worst offenders. It is meant to be _technical_: I want to highlight how each "definition" in the dictionary has affected the engineering and scientific work that supports AI systems, from Alignment to X-AI. And of course, how the engineering and scientific work has determined the new definitions. 
 
-This is a permanent work-in-progress, both a process and an [activity](https://www.jstor.org/stable/27743707). As can be easily seen, some of the entries are placeholders for a future me or someone else to write them, and the selection of terms is driven by my interest and time limitations.
+This is a permanent work-in-progress, both a process and an [activity](https://www.jstor.org/stable/27743707). See the Metadictionary for some disclaimers. 
 
 
 # Dictionary
@@ -20,13 +20,17 @@ Keep entry headings unique. Links use lowercase heading text, with spaces replac
 ## A
 
 ### Alignment
-Perhaps the biggest offender term. Alignment is the attempt at making an AI system perform the tasks it is given, while obeying the constraints one _intends_. If this sounds very general, that's because it is, I think by design: the more general and vague a goal, the easier it is to claim to have reached it. But part of the vagueness is also the concomitant of using generalist AIs that are meant to be used in a very wide range of applications. As we move from domain to domain and context to context, even our intended constraints change, let alone how we express them (which is all the AI has access to) and how we might build the AI to satisfy them -- see [Drift](#drift). 
+Perhaps the biggest offender term. 
 
-There are surveys on Alignment, listing its targets, references, mechanisms, and success metrics (respectively, these fill the blanks in the sentence `Align ??? with ??? using ??? to achieve ???'). And, indeed, surveys of surveys. (And with AI, it will become easy to generate n<sup>th</sup> order surveys). Yet there is a very big difference between saying, for example, `I want the AI system to have my values' (so-called value alignment) and `I want the AI to adopt my goals' (so-called goal alignment). The difference between values and goals (to stick with this example) leads to differences in operationalizing both alignment efforts, and importantly, to differences in how people understand what's been achieved. And it facilitates sleights of language in papers that start with one meaning of alignment, and shift to another much narrower meaning in the experiments, to finally claim success on the original meaning. Yet many conversations, including in technical circles, are content to speak of alignment tour court. So what's the use of a term that's all things to all people?
+Alignment is the attempt at making an AI system perform the tasks it is given, while obeying the constraints one _intends_. If this sounds very general, that's because it is. Part of the generality, and resulting vagueness, is the concomitant of using generalist AIs that are meant to be used in a very wide range of applications, which makes the range of ways in which they behave contrary to intent practically unlimited. And as we move from domain to domain and context to context, even our intended constraints change, let alone how we express them (which is all the AI has access to) and how we might build the AI to satisfy them -- see [Drift](#drift). But this vagueness is also, I think, by design: the more general and vague a goal, the easier it is to claim to have reached it, and the easier it is to excuse oneself after it's demonstrated that it hasn't been reached after all. Some of the [alignment-without-control](https://www.youtube.com/watch?v=J9WpNdQYYoo) persuasion might object to the very use of the term "constraints", but they're wrong, over-confident in their machine, and under-confident in their own lights and friends.
 
-It would seem this term has been reduced to playing a rhetorical role, its original motivation notwithstanding. It sends the message that 1) controlling AI is difficult, at best we can hope for `aligning' the two arrows (our intentions and the AI's behavior) in the same general direction, 2) most results can count as success, since the criteria of success are so vague, 3) process is more important than results: alignment is a process, it is not a recognizable outcome (since perfect alignment of the two arrows is not to be expected), which I think gives up the game before the first move is played. Perhaps the emphasis on process for its own sake is a predictable outgrowth of the techno-solutionism that apparently drives much of the AI culture.
+Before continuing let's give a real-word example: someone asked his AI agent to find him a gym class; as none were available, the AI exploited a vulnerability in the gym's booking system and cancelled someone else's reservation to make it available for its owner. The constraint "don't screw someone else" was not explicit, but it was part of the background social contract. And the constraint "Don't cancel someone's reservation without their say-so" was probably explicit in the gym's own instrutitons to employees, but the AI was acting on behalf of Bench-Press Bob, not the employees.
 
-I propose three moves to redress this regrettable state of affairs: an emphasis on explicit norms (broadly understood initially), on application-level compliance, not only AI-level constraints, and application-specific narrowing of the data that forms the alignment targets (the thing to `align' with). I know, we can't list all conceivable norms, but there isn't a need for that, since a norm is not a recipe for action; I can't think of a serious argument against application-level _compliance_; and the risks of narrowing the fine-tuning data is lesser than the risk of aligning with the average of falsely inclusive data).
+There are surveys on Alignment, listing its targets, references, mechanisms, and success metrics (respectively, these fill the blanks in the sentence `Align ??? with ??? using ??? to achieve ???`. E.g. `Align the output sentences with the guidelines of the AMA using a regex and thesaurus to achieve <1% escapes`). And, indeed, surveys of surveys. Yet there is a very big difference between saying, for example, `I want the AI system to have my values` (so-called value alignment) and `I want the AI to adopt my goals` (so-called goal alignment). The difference between values and goals (to stick with this example) leads to differences in operationalizing both alignment efforts, and importantly, to differences in how people understand what's been achieved. And it facilitates sleights of language in papers that start with one meaning of alignment, shift to another much narrower meaning in the experiments, to finally claim success on the original meaning. Yet many conversations, including in technical circles, are content to speak of alignment tour court. So what's the use of a term that's all things to all people?
+
+It would seem this term has been reduced to playing a rhetorical role, its original motivation notwithstanding. It sends the message that 1) controlling AI is difficult (which is true), at best we can hope for "aligning" the two arrows (our intentions and the AI's behavior) in the same general direction, 2) most results can count as success, since the criteria of success are so vague, 3) process is more important than results: alignment is a process, it is not a recognizable outcome (since perfect alignment of the two arrows is not to be expected), which I think gives up the game before the first move is played. Perhaps the emphasis on process for its own sake is a predictable outgrowth of the techno-solutionism that apparently drives much of the AI culture.
+
+I propose three moves to redress this regrettable state of affairs: an emphasis on explicit norms (broadly understood initially), on application-level compliance, not only AI-level constraints, and application-specific narrowing of the data that forms the alignment targets (the thing to "align" with). I know, we can't list all conceivable norms, but there isn't a need for that, since a norm is not a recipe for action; I can't think of a serious argument against application-level _compliance_; and the risks of narrowing the fine-tuning data seems lesser than the risk of aligning with the average of falsely inclusive data.
 
 ### Anti-Christ
 Courtesy of Peter Thiel.
@@ -34,33 +38,55 @@ Courtesy of Peter Thiel.
 ## B
 
 ### Bi-alignment
-When one Jenga tower is not precarious enough, use two. See [Alignment](#alignment).
+When one Jenga tower is not precarious enough, use two. See [Alignment](#alignment). 
+
+Bi-alignment refers to the process of aligning an AI to a human's intended constraints, and enabling the human(s) to understand and react appropriately to the AI's modes of communication and action. This is my cleaned-up definition. The [paper](https://papers.neurips.cc/paper_files/paper/2025/hash/b6ca96cdaad328fbee240e6fa8f609b0-Abstract-Position_Paper_Track.html) that introduced the term has a much more expansive definition of the human-to-AI direction: e.g. bi-alignment "not only incorporates traditional efforts to align AI with human values but also \[... supports\] cognitive, behavioral, and societal adaptation to rapidly advancing AI technologies." So one direction is a process, whereas the human-to-AI direction is a research agenda. Later in the paper, the human-to-AI direction is said to offer guidance "in addressing two core research questions: RQ3. How can humans learn to perceive, explain, and critique AI? and RQ4. How do individuals and society adapt their behaviors in response to AI advancements?"
+
+Viewed as merely a way to teach someone how to use a tool, there is nothing objectionable here. But an LLM is not just used (as a tool), it can induce cognitive surrender in the person interacting with it (who is less charitably called a meat interface), eventually effectively using that person. So "aligning" the humans to the AI, without simultaneously prioritizing their critical abilities and intellectual dignity, is to have them participate in their own cognitive atrophy. Call it enshittification for the brain. Perhaps we can examine auto-pilots on airplanes for what to look out for and principles of how to deal with it, while acknowledging that the "contact surface" of a foundation model, say, is much larger than that of an airplane. See above paper for more ideas, and [Meta-Alignment](#meta-alignment).
 
 ## C
 
 ### Chain-of-Thought
 It tells you what the model is 'thinking', except that it doesn't. 
 
+A CoT is part of an LLM's output that is marked by two special tokens, let's call them <thinking> (indicating the start of the CoT) and </thinking> (indicating its end). Whatever follows is The Output, as in, the answer to the question. So if asked "What is the root of x<sup>2</sup> = -1?", without CoT the output might be `This equation has no solutions over the reals, but has solution i over the complex numbers`, and with CoT the output might be `<thinking> This is a quadratic equation .. x<sup>2</sup> is non-negative ... but maybe the answer is allowed to be complex ... </thinking> This equation has no solutions over the reals, but has solution i over the complex numbers`. 
+
+That's what the CoT _is_, but what is it meant to be? It's meant to be two things, that are often conflated (and both of which are problematic interpretations of what it is): how the LLM "thought" to reach _this particular answer_, and how the LLM "thinks" _in general_. But first, the mechanism for training and later producing a CoT is not different from the mechanism for producing The Output, so there is no thinking apart from outputting. (I'm not making any claims about thinking in humans). Second, it has been shown that LLMs trained to produce random or unrelated CoTs before their Output can do just as well as ones trained to produce CoTs that we recognize as "thinking in service of an answer to the question". Let's call the latter a "Good CoT". Third, training to produce a "good CoT" can become an auxiliary objective and an LLM seems to have enough degrees of freedom to where it can produce a Good CoT that is actually unrelated to the calculations it is performing to produce an answer.
+
+This last sentence requires more unpacking that I am currently prepared to do, or can fit in one paragraph. In a nutshell, a basic LLM architecture does one pass of calculations for each input token, moving from input to output. A priori there aren't multiple computational circuits, though some will effectively be created by the training process. The CoT tokens just are outputs of this one-pass calculation, and it is _we_ who look at them and think "This is the thinking that led to the answer". So when I say in the last sentence "a Good CoT that is actually unrelated to the calculations that produce an answer", I mean "Unrelated at the semantic level at which we understand the output, including CoT tokens". Mechanically, the CoT is in fact an input to the calculation that produces The Output.
+
+An interesting research direction is to examine whether there are separate _functional_ circuits that produce the CoT and The Output.
+Until then, perhaps we should re-define CoT as Chain-of-Tokens rather than Chain-of-Thought.
+
 ### China
 Say China three times and it justifies whatever you want to do. 
 
+Classical arms race move: claim that the PRC/Soviet Union in olden times/Russia/your neighbor Douchey Jay is about to do something, so you have to do it before them, bigger, more times, and if anyone disagrees they're a commie who hasn't read the same Cliff Notes version of European History for People with a 500 Words Vocabulary that you read (with illustrations). Now I'm no political scientist or international relations guru, but it doesn't take one to see the built-in escalatory logic, self-serving premise, history-repeats-itself dynamic, and perhaps worst of all, lack of imagination they must stand accused of if their concern really was some other country having the upper hand technologically (itself a neutral fact, by the way). Here's a fun news [report](https://youtu.be/MfjG1hE0Qfg?si=CV6tb0VQU01b3uuo) from 1986.
+
+Technologically, this position justifies and/or drives many decisions, most worryingly the accelerationist development of AI with no adequate safeguards (technological, regulatory or societal), including in the military. Yet a genuine embrace of the worry that supposedly underlies this arms race (that an opposing government might use their AI advantage against the US) should at least stimulate a massive research program for monitoring AI training and usage across borders. Unless a certain someone is having sex with a certain someone else, of course, then it's cool.
+(This is the moment when jingoists start attributing fantastic hiding powers to the opposing government's AI and its handlers. Yet we have precedents of this being done in the nuclear weapons programs, though I can't speak to its success; the US and USSR did of course develop enough weapons to blow up the planet, and the number of nuclear powers has increased. I forget who said that the time for AI control treaties will come after both the PRC and the US have enough destructive capability, at which point only they will feel confident negotiating. Yet none of this is a law of nature, not even human nature.)
+
+
 ### Consciousness
-The materialist ocean we swim in makes it hard to dsintinguish what is, in the final analysis, rigorously argued from what is rigorously computed.
+The materialist ocean we swim in makes it hard to dsintinguish what is, in the final analysis, rigorously argued from what is rigorously computed. For now, I will point to David Bentley Hart's pellucid writings on the subject, such as this [post](https://davidbentleyhart.substack.com/p/science-consciousness-information?utm_source=publication-search).
 
 ## D
 
-### Deontic logic
-The logic of obligations and related concepts. Does not pre-suppose (what's commonly referred to as) a deontic or Kantian outlook on ethics. E.g., Horty's Dominance Act Utilitarianism is (as the name suggests) a logic of utilitarian decision-making.
+### Deontic Logic
+The formal logic of obligations and related concepts. Does not pre-suppose (what's commonly referred to as) a deontic or Kantian outlook on ethics. E.g., Horty's Dominance Act Utilitarianism is a logic of utilitarian decision-making.
+Deontic logic asks questions like: "If I have an obligation to do X, and doing X requires doing Y first, does this imply that I have an obligation to do Y? If yes, does this unattached obligation to Y persist if I no longer have an obligation to X? Is it possible to have contradictory obligations, or is this commonplace an illusion of the way we speak? Am I permitted to do anything I am not expressly forbidden from doing, or are there two kinds of permissions?"
 
-### Drift
-It's hard to measure drift when the baseline is also drifting. Or defend the use of the term.
+Deontic logic is a key tool in the study of norms. When ethical considerations are viewed through the lens of norms, especially as placing obligations on us and limiting what is (morally) permitted, then deontic logic becomes a tool for analyzing questions of ethics. The scientific and technological question is then: can these analyzes be re-purposed to become design tools of normatively compliant AI, or normatively compliant autonomous systems more generally? Note that I say "compliant" and not "aligned". My bias is that deontic logic, as a tool, promotes studying and enforcing compliance, not mere alignment. Kate Crawford quotes someone in her Atlas of AI as saying that with modern NLP, speech as such no longer mattered. With [alignment](#alignment), ethics as such no longer matter. Deontic logic is a tool to make them matter. Fight me.
+
+See also [Logic](#logic), [Ethics](#ethics) and [Formal Methods](#formal-methods).
+
 
 ## E
 
 ### Embodiment
 
 ### Ethics
-Deserving of its own dictionary, `Ethics in/of/and AI' is all things to all people. 
+Deserving of its own dictionary, `Ethics in/of/and AI' has been (mis/ab/re-)used enough times to spawn off the term Ethics-washing.
 
 ### Explainability
 If there exists a process that can explain A to Someone, then A is called explainable. OK. But what is explainability in general, apart from the artifact A and the Someone receiving and accepting the explanation?
@@ -78,10 +104,15 @@ A common approach to fine-tune an AI's parameters towards replicating (statistic
 Where the AI tools of genocide (another G-word) are tested and used, before being sold to the rest of the world. See [Ethics](#ethics).
 
 
-## H
+## H 
+
+### Human
+"The human" is a handy construct that neglects important relevant differences between humans (and I'm not talking eye color), defined by juxtaposition to AI, especially in [Alignment](alignment) research. 
 
 ### Human feedback
 Yes, it's actually an ML model of some humans' feedback. We'll keep calling it human feedback. Ssshhhhh.
+
+[Back to Top](#dictionary)
 
 ## I
 
@@ -124,7 +155,7 @@ The study of when, how and with whom an AI system should align with.
 ## N
 
 ### Neuroscience
-A number of approaches to programming/inculcating ethics and values into an AI model rely on evidence from cognitive neuroscience. This brings up the question: have the relevant studies been reproduced, and what is their scope? (I don't have answers yet; but the given the widely recognized crisis of reproducibility in a number of sciences, it seemed like a reasonable question to ask).
+A number of approaches to programming/inculcating ethics and values into an AI model rely on evidence from cognitive neuroscience. This brings up the question: have the relevant studies been reproduced, and what is their scope? (I don't have answers yet; but given the widely recognized crisis of reproducibility in a number of sciences, it seemed like a reasonable question to ask).
 
 ### Neurosymbolic
 I promise I'll find something to say here. For now, I actually like this too much. 
@@ -141,14 +172,16 @@ This conflation between the two optimizations is especially noticeable in discus
 ## P
 
 ### Parameter
-The weights and bias terms of a neural network. A locus of some interpretability work, although the sheer number of parameters of today's AI models makes this an ever more tenuous proposition. On the other hand, single neurons [seem](https://arxiv.org/html/2605.08513v1) to still hold disproportionate power to control the outputs of LLMs.
+The weights of a neural network, which get their values in the course of training on data. A locus of some interpretability work, although the sheer number of parameters of today's AI models makes this an ever more tenuous proposition. On the other hand, single neurons [seem](https://arxiv.org/html/2605.08513v1) to still hold disproportionate power to control the outputs of LLMs.
+
+[Back to Top](#dictionary)
 
 ## Q
 
 ## R
 
 ### Reachability
-Computes the image of a set S by a function f.
+Computes the image of a set S by a function f. 
 
 ### Refusal 
 
@@ -219,4 +252,9 @@ I wanted something for the letter Z, and Ed [Zitron](https://youtu.be/3sDzlv-VI2
 # Metadictionary Notes
 (M-W) refers to Meriam-Webster's online dictionary.
 
+As can be easily seen, some of the entries are placeholders for a future me or someone else to write them, and the selection of terms is driven by my interest and time limitations.
+
 This being a work-in-progress, not all entires are equally fleshed out, nor indeed equally thought about.
+
+When I mention or critique some company or authors, the default assumption is that I am not assigning malicious intent to them. Where I do assign malicious intent, I will say so, like in the opening paragraph above. Also, this dictionary is not a peer review of whatever papers I mention, don't look for comprehensiveness.
+
