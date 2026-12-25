@@ -172,7 +172,13 @@ This conflation between the two optimizations is especially noticeable in discus
 ## P
 
 ### Parameter
-The weights of a neural network, which get their values in the course of training on data. A locus of some interpretability work, although the sheer number of parameters of today's AI models makes this an ever more tenuous proposition. On the other hand, single neurons [seem](https://arxiv.org/html/2605.08513v1) to still hold disproportionate power to control the outputs of LLMs.
+The weights of a neural network, which get their values in the course of training on data. For a given architecture, the weights dictate what calculations the neural net (NN) performs, which is why "Open-source AI" typically means open-parameters.
+Parameters are a locus of some interpretability work, although the sheer number of parameters of today's AI models makes this an ever more tenuous proposition. On the other hand, single neurons [seem](https://arxiv.org/html/2605.08513v1) to still hold disproportionate power to control the outputs of LLMs.
+
+The number of parameters is often used as a measure of the size of the NN -- fair -- and as proxy for its expressiveness ("how many different things" can it learn?) -- which is questionable in certain ranges: through distillation, we know that we could obtain similar performance from a smaller net (read, one with fewer parameters). But this doesn't mean that it is possible to directly train the smaller net to obtain that performance. So while experience has borne out the intuition that larger models typically learn better than smaller models, this seems to be an effect of the training algorithms, not something intrinsic to the model size. A smaller model, distilled from the larger one, can perform just as well - we just don't know how to train it from scratch as well. (There's active research on the parameter landscape and how training algorithms traverse it).
+
+The fact that the number of parameters is used as an easy measure of expressiveness can perpetuate the notion that no concepts need a priori structure to learn; rather, the notion goes, increase the number of parameters and watch concepts, etc, emerge. (Perhaps this is a restatement of Sutton's [Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)).
+
 
 [Back to Top](#dictionary)
 
@@ -182,6 +188,9 @@ The weights of a neural network, which get their values in the course of trainin
 
 ### Reachability
 Computes the image of a set S by a function f. 
+
+### Recursive Self-Improvement
+<!--- CACM 11/2026 --->
 
 ### Refusal 
 
