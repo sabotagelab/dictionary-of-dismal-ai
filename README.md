@@ -1,4 +1,4 @@
-A dictionary of common concepts and terms in AI -- and their effects on the technical work they describe, and the culture and worldview they promote. Written in fits and starts, with each entry meant to be 3 paragraphs max, and keeping links to a minimum.
+A dictionary of common concepts and terms in AI -- and their effects on the technical work they describe, and the culture and worldview they promote. Written in fits and starts, with each entry meant to be a few paragraphs only, and keeping links to a minimum.
 
 Anthropic, Amazon and OpenAI famously stole tons of copyrighted work, shredded books (including [rare](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/) books), and pretty much pillaged their way towards building their AI systems. There's another pillaging in progress: that of concepts and terms that ground our understanding of our society, values, and relations to each other. By adopting a smallest common calculable denominator to  values and concepts, and re-defining the terms used to denote them, (the culture of) AI is shaping our worldview -- and therefore our world -- into something dismal. 
 
@@ -38,11 +38,13 @@ Courtesy of Peter Thiel.
 ## B
 
 ### Bi-alignment
-When one Jenga tower is not precarious enough, use two. See [Alignment](#alignment). 
+When one Jenga tower is not precarious enough, use two. 
 
 Bi-alignment refers to the process of aligning an AI to a human's intended constraints, and enabling the human(s) to understand and react appropriately to the AI's modes of communication and action. This is my cleaned-up definition. The [paper](https://papers.neurips.cc/paper_files/paper/2025/hash/b6ca96cdaad328fbee240e6fa8f609b0-Abstract-Position_Paper_Track.html) that introduced the term has a much more expansive definition of the human-to-AI direction: e.g. bi-alignment "not only incorporates traditional efforts to align AI with human values but also \[... supports\] cognitive, behavioral, and societal adaptation to rapidly advancing AI technologies." So one direction is a process, whereas the human-to-AI direction is a research agenda. Later in the paper, the human-to-AI direction is said to offer guidance "in addressing two core research questions: RQ3. How can humans learn to perceive, explain, and critique AI? and RQ4. How do individuals and society adapt their behaviors in response to AI advancements?"
 
 Viewed as merely a way to teach someone how to use a tool, there is nothing objectionable here. But an LLM is not just used (as a tool), it can induce cognitive surrender in the person interacting with it (who is less charitably called a meat interface), eventually effectively using that person. So "aligning" the humans to the AI, without simultaneously prioritizing their critical abilities and intellectual dignity, is to have them participate in their own cognitive [atrophy](https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual). Call it enshittification for the brain. Perhaps we can examine auto-pilots on airplanes for what to look out for and principles of how to deal with it, while acknowledging that the "contact surface" of a foundation model, say, is much larger than that of an airplane. See above paper for more ideas, and [Meta-Alignment](#meta-alignment).
+
+See also [Alignment](#alignment). 
 
 ## C
 
@@ -61,9 +63,10 @@ Until then, perhaps we should re-define CoT as Chain-of-Tokens rather than Chain
 ### China
 Say China three times and it justifies whatever you want to do. 
 
-Classical arms race move: claim that the PRC/Soviet Union in olden times/Russia/your neighbor Douchey Jay is about to do something, so you have to do it before them, bigger, more times, and if anyone disagrees they're a commie who hasn't read the same Cliff Notes version of European History for People with a 500 Words Vocabulary that you read (with illustrations). Now I'm no political scientist or international relations guru, but it doesn't take one to see the built-in escalatory logic, self-serving premise, history-repeats-itself dynamic, and perhaps worst of all, lack of imagination they must stand accused of if their concern really was some other country having the upper hand technologically (itself a neutral fact, by the way). Here's a fun news [report](https://youtu.be/MfjG1hE0Qfg?si=CV6tb0VQU01b3uuo) from 1986.
+Classical arms race move: claim that the PRC/Soviet Union in olden times/Russia/your neighbor Douchey Jay is about to do something, so you have to do it before them, bigger, more times, and if anyone disagrees they're a commie who hasn't read the same Cliff Notes version of European History for People with a 500 Words Vocabulary that you read (with illustrations). Unless a certain someone is having sex with a certain someone else, of course, then it's cool.
+Now I'm no political scientist or international relations guru, but it doesn't take one to see the built-in escalatory logic, self-serving premise, history-repeats-itself dynamic, and perhaps worst of all, lack of imagination they must stand accused of if their concern really was some other country having the upper hand technologically (itself a neutral fact, by the way). Here's a fun news [report](https://youtu.be/MfjG1hE0Qfg?si=CV6tb0VQU01b3uuo) from 1986.
 
-Technologically, this position justifies and/or drives many decisions, most worryingly the accelerationist development of AI with no adequate safeguards (technological, regulatory or societal), including in the military. Yet a genuine embrace of the worry that supposedly underlies this arms race (that an opposing government might use their AI advantage against the US) should at least stimulate a massive research program for monitoring AI training and usage across borders. Unless a certain someone is having sex with a certain someone else, of course, then it's cool.
+Technologically, this position justifies and/or drives many decisions, most worryingly the accelerationist development of AI with no adequate safeguards (technological, regulatory or societal), including in the military. Yet a genuine embrace of the worry that supposedly underlies this arms race (that an opposing government might use their AI advantage against the US) should at least stimulate a massive research program for monitoring AI training and usage across borders. 
 (This is the moment when jingoists start attributing fantastic hiding powers to the opposing government's AI and its handlers. Yet we have precedents of this being done in the nuclear weapons programs, though I can't speak to its success; the US and USSR did of course develop enough weapons to blow up the planet, and the number of nuclear powers has increased. I forget who said that the time for AI control treaties will come after both the PRC and the US have enough destructive capability, at which point only they will feel confident negotiating. Yet none of this is a law of nature, not even human nature.)
 
 
@@ -76,9 +79,9 @@ The materialist ocean we swim in makes it hard to dsintinguish what is, in the f
 The formal logic of obligations and related concepts. Does not pre-suppose (what's commonly referred to as) a deontic or Kantian outlook on ethics. E.g., Horty's Dominance Act Utilitarianism is a logic of utilitarian decision-making.
 Deontic logic asks questions like: "If I have an obligation to do X, and doing X requires doing Y first, does this imply that I have an obligation to do Y? If yes, does this unattached obligation to Y persist if I no longer have an obligation to X? Is it possible to have contradictory obligations, or is this commonplace an illusion of the way we speak? Am I permitted to do anything I am not expressly forbidden from doing, or are there two kinds of permissions?"
 
-Deontic logic is a key tool in the study of norms. When ethical considerations are viewed through the lens of norms, especially as placing obligations on us and limiting what is (morally) permitted, then deontic logic becomes a tool for analyzing questions of ethics. The scientific and technological question is then: can these analyzes be re-purposed to become design tools of normatively compliant AI, or normatively compliant autonomous systems more generally? Note that I say "compliant" and not "aligned". My bias is that deontic logic, as a tool, promotes studying and enforcing compliance, not mere alignment. Kate Crawford quotes someone in her Atlas of AI as saying that with modern NLP, speech _as such_ no longer mattered. With [alignment](#alignment), ethics as such no longer matter. Deontic logic is a tool to make them matter. Fight me.
+Deontic logic is a key tool in the study of norms. When ethical considerations are viewed through the lens of norms, especially as placing obligations on us and limiting what is (morally) permitted, then deontic logic becomes a tool for analyzing questions of ethics. The scientific and technological question is then: can these analyzes be re-purposed to become design tools of normatively compliant AI, or normatively compliant autonomous systems more generally? Note that I say "compliant" and not "aligned". My bias is that deontic logic, as a tool, promotes studying and enforcing compliance, not mere alignment. Kate Crawford quotes someone in her Atlas of AI as saying that with modern NLP, speech _as such_ no longer mattered. With alignment ethics as such no longer matter. Deontic logic is a tool to make them matter. Fight me.
 
-See also [Logic](#logic), [Ethics](#ethics) and [Formal Methods](#formal-methods).
+See also [Logic](#logic), [Ethics](#ethics), [Alignment](#alignment), and [Formal Methods](#formal-methods).
 
 
 ## E
@@ -86,7 +89,15 @@ See also [Logic](#logic), [Ethics](#ethics) and [Formal Methods](#formal-methods
 ### Embodiment
 
 ### Ethics
-Deserving of its own dictionary, `Ethics in/of/and AI' has been (mis/ab/re-)used enough times to spawn off the term Ethics-washing.
+In/of/and AI, "Ethics" has been mis/ab/re-used enough times to deserve its own dictionary.
+
+### Ethics-Washing
+Refers to the practice of claiming your AI is "ethical" in a very narrow sense in order to divert attention from the horrors plaguing practically everything else about your system. Example: the Israeli army has deployed AI-based targeting [systems](https://www.972mag.com/lavender-ai-israeli-army-gaza/) during its genocide in [Gaza](https://www.theguardian.com/film/naza). So the full picture is that an occupying army is perpetrating a genocide against a population, live-streamed for the world to see (and mostly do nothing about it or actively support it); but this same army can focus the discussion on the fact that its targeting system has a parameter that sets the ratio of civilian deaths to intended target --> claim that it is obeying International Humanitarian [Law](https://www.icrc.org/sites/default/files/external/doc/en/assets/files/other/icrc-002-0703.pdf) --> claim the system is ethical, thus washing innocents' blood with a single parameter. Every step in the above chain of sophistry is questionable and does not hold water.
+
+Technologically, there's a sizable literature which operationalizes every aspect X of the applicable ethical constraints by a parameter in the AI system, then says "You set the values of these parameters" and chants "I'm a technologist, not an ethicist" on the way to the next paper. As a _first_ approach to the problem, it's natural enough, but it falls woefully short of adequacy; it's a Week 1 homework assignment, not a serious systems research, building, and validation effort. 
+The dismal effect (apart from all the obvious stuff) is that the mere existence of a measurable proxy (the parameter) becomes sufficient for claiming that ethical aspect X has been adequately addressed. At most, one can debate what value the parameter should be set to. But even there, the retort can come back that we will learn that parameter's value as well, which moves the debate to the sort of data that should be collected and curated to learn that value, further distancing us from the substantial issues, and burying them in a technical morass that many engineers are all too happy to jump into because it's home turf. And when it comes to specifically military deployments of AI, the data will not be shared for that debate to take place, even on the terms of the ethics-washers.
+
+
 
 ### Explainability
 If there exists a process that can explain A to Someone, then A is called explainable. OK. But what is explainability in general, apart from the artifact A and the Someone receiving and accepting the explanation?
@@ -104,7 +115,7 @@ The biggest issue (to my mind) with feedback nowadays is that it is by and large
 
 The dismal effect here is that by accepting opaque feedback, we create then get habituated to the notion that everything can be quantified then fuzzified to no end, including moral values, subtle but foundational metaphysical concepts, different forms of expertise, and emotions. The key criterion for feedback quality becomes whether it can be squeezed through the data input funnel. And since all human feedback forms are expressions, whatever cannot be expressed in the given feedback modality at the required speed is not simply lost - it is discarded as irrelevant.
 
-One form of feedback escapes these issues: formally verified feedback, which is correct by construction. For example if an AI outputs that "1+2=2", this can be formally verified and the results of the verification used as feedback to fine-tune/guide the AI. 
+One form of feedback escapes these issues: formally verified feedback, which is correct by construction. For example if an AI outputs that "1+2=2", this can be formally verified and the results of the verification used as feedback to fine-tune/guide the AI. Needless to say, formal feedback applies to a very narrow set of tasks.
 
 See also [Human](#human), [Human feedback](#human-feedback), [Formal Methods](#formal-methods).
 
@@ -113,13 +124,13 @@ See also [Human](#human), [Human feedback](#human-feedback), [Formal Methods](#f
 ## G
 
 ### Gaza
-Where the AI tools of genocide (another G-word) are tested and used, before being sold to the rest of the world. See [Ethics](#ethics).
+Where the AI tools of genocide (another G-word) are tested and used, before being sold to the rest of the world. See also [Ethics-Washing](#ethics-washing).
 
 
 ## H 
 
 ### Human
-"The human" is a handy construct that neglects important relevant differences between humans (and I'm not talking eye color), defined by juxtaposition to AI, especially in [Alignment](alignment) research. 
+"The human" is a handy construct that neglects important relevant differences between humans (and I'm not talking eye color), defined by juxtaposition to AI, especially in alignment research. 
 
 ### Human feedback
 Yes, it's actually an ML model of some humans' feedback. We'll keep calling it human feedback. Ssshhhhh.
@@ -258,6 +269,8 @@ Can stochasticity save us from determinism?
 ### War
 The pursuit of economic [viability](https://www.ohchr.org/en/press-releases/2025/07/forever-occupation-genocide-and-profit-special-rapporteurs-report-exposes) by other means.
 
+[Back to Top](#dictionary)
+
 ## X
 
 ### XAI
@@ -269,6 +282,8 @@ See [Explainability](#explainability)
 
 ### Zitron
 I wanted something for the letter Z, and Ed [Zitron](https://youtu.be/3sDzlv-VI2U?si=bpTm8GR1I2AGk2EM) is the most fun-to-watch dour Cassandra about the economics of AI. Which doesn't mean he's wrong. I suggest an ML architecture with a Zitron module that predicts the worst-case outcome of a proposed ML decision and sends it to the C-suite.
+
+[Back to Top](#dictionary)
 
 # Metadictionary
 (M-W) refers to Meriam-Webster's online dictionary.
