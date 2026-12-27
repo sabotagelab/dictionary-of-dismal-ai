@@ -270,7 +270,7 @@ See [Explainability](#explainability)
 ### Zitron
 I wanted something for the letter Z, and Ed [Zitron](https://youtu.be/3sDzlv-VI2U?si=bpTm8GR1I2AGk2EM) is the most fun-to-watch dour Cassandra about the economics of AI. Which doesn't mean he's wrong. I suggest an ML architecture with a Zitron module that predicts the worst-case outcome of a proposed ML decision and sends it to the C-suite.
 
-# Metadictionary Notes
+# Metadictionary
 (M-W) refers to Meriam-Webster's online dictionary.
 
 As can be easily seen, some of the entries are placeholders for a future me or someone else to write them, and the selection of terms is driven by my interest and time limitations.
